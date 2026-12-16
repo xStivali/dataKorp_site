@@ -4,7 +4,7 @@ Landing page da DataKorp, empresa de desenvolvimento de software, dados e automa
 
 **Site:** [datakorp.com.br](https://datakorp.com.br)
 
-![Página inicial da DataKorp](publicar/assets/og.jpg)
+![Página inicial da DataKorp](landing%20page/publicar/assets/og.jpg)
 
 ## O problema
 
@@ -26,13 +26,13 @@ HTML, CSS, JavaScript, WebGL / Three.js, Canvas 2D, Preact e esbuild (para empac
 ## Estrutura
 
 ```
-landing page/   versão de desenvolvimento (inclui estudos anteriores de hero)
-publicar/       versão de produção, publicada como site estático
+landing page/            versão de desenvolvimento
+landing page/publicar/   versão de produção, publicada como site estático
 ```
 
 ## Rodando localmente
 
-Não precisa instalar nada: abra `publicar/index.html` no navegador.
+Não precisa instalar nada: abra `landing page/publicar/index.html` no navegador.
 
 ## Créditos
 
