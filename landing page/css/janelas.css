@@ -1,0 +1,79 @@
+html.modal-aberto { overflow:hidden; }
+dialog.janela { color:var(--text); background:#0d0d0d; border:1px solid var(--line); border-radius:18px; padding:0; margin:auto; width:min(1120px,calc(100vw - 24px)); max-height:calc(100dvh - 24px); overflow:auto; box-shadow:0 40px 120px rgba(0,0,0,.8); }
+dialog.janela[open] { animation:janela .35s cubic-bezier(.2,.7,.2,1); }
+dialog.janela::backdrop { background:rgba(0,0,0,.72); backdrop-filter:blur(8px); }
+@keyframes janela { from { opacity:0; translate:0 16px; } }
+.fechar { position:absolute; z-index:5; top:12px; right:12px; width:38px; height:38px; border-radius:10px; border:1px solid var(--line); background:rgba(20,20,20,.85); color:#fff; font-size:22px; line-height:1; cursor:pointer; }
+.fechar:hover { background:#222; }
+
+.sobre { display:grid; grid-template-columns:.9fr 1fr; min-height:560px; }
+#fluid { position:relative; min-height:300px; background:#080808; }
+.sobre .texto { padding:clamp(28px,4vw,56px); display:flex; flex-direction:column; justify-content:center; align-items:flex-start; gap:24px; }
+.sobre h2, .previa h2 { font:600 clamp(26px,3vw,38px)/1.12 Montserrat,sans-serif; letter-spacing:-.03em; }
+.sobre p { color:var(--muted); font-size:18px; }
+.sobre ul { list-style:none; display:grid; gap:12px; font-size:15px; }
+.sobre li { display:flex; gap:12px; align-items:center; }
+.sobre li::before { content:""; width:7px; height:7px; background:var(--laztro); }
+
+.previa { padding:clamp(18px,3vw,32px); }
+.previa header { padding-right:48px; margin-bottom:20px; }
+.previa header p { color:var(--muted); font-size:14px; margin-top:6px; }
+#laztro-app { display:grid; grid-template-columns:200px 1fr; min-height:500px; border:1px solid var(--line); border-radius:12px; overflow:hidden; background:#0a0a0a; }
+#laztro-app aside { display:flex; flex-direction:column; gap:4px; padding:16px 10px; border-right:1px solid var(--line); background:#0f0f0f; }
+#laztro-app .marca { display:flex; align-items:center; gap:9px; padding:4px 10px 18px; font:600 18px Montserrat,sans-serif; }
+#laztro-app .marca i { width:12px; height:12px; background:var(--laztro); }
+#laztro-app aside button { text-align:left; padding:10px 12px; border-radius:8px; border:0; background:none; color:var(--muted); font:500 14px Inter,sans-serif; cursor:pointer; }
+#laztro-app aside button:hover { color:#fff; background:#171717; }
+#laztro-app aside button.on { color:#fff; background:rgba(232,163,61,.14); box-shadow:inset 2px 0 var(--laztro); }
+#laztro-app main { padding:22px; min-width:0; }
+#laztro-app h3 { font:600 20px Montserrat,sans-serif; margin-bottom:18px; }
+#laztro-app h4 { font:500 13px Inter,sans-serif; color:var(--muted); margin:24px 0 10px; }
+.kpis { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+.kpis div { padding:14px; border:1px solid var(--line); border-radius:10px; background:#111; display:grid; gap:6px; }
+.kpis small { color:var(--muted); font-size:12px; }
+.kpis strong { font:600 28px Montserrat,sans-serif; }
+.kpis .alerta strong { color:var(--laztro); }
+.barras { display:flex; gap:12px; height:130px; }
+.barras div { flex:1; max-width:64px; display:flex; flex-direction:column; justify-content:flex-end; align-items:center; gap:6px; }
+.barras i { width:100%; border-radius:5px 5px 0 0; background:linear-gradient(var(--laztro),rgba(232,163,61,.25)); max-height:calc(100% - 22px); transition:height .4s; }
+.barras small { font-size:11px; color:var(--muted); }
+.tabela { display:grid; gap:6px; }
+.linha { display:grid; grid-template-columns:52px 1fr 90px 130px; gap:10px; align-items:center; text-align:left; padding:11px 12px; border-radius:9px; border:1px solid var(--line); background:#111; color:#fff; font:400 13px Inter,sans-serif; cursor:pointer; transition:border-color .2s; }
+.linha:hover { border-color:rgba(232,163,61,.55); }
+.tag { justify-self:end; padding:4px 8px; border-radius:99px; font-size:11px; background:#1d1d1d; color:var(--muted); }
+.tag.alerta { background:rgba(232,163,61,.16); color:var(--laztro); }
+.topo { display:flex; justify-content:space-between; align-items:flex-start; }
+.acao { padding:9px 14px; border-radius:8px; border:0; background:var(--laztro); color:#0a0a0a; font:500 13px Inter,sans-serif; cursor:pointer; }
+.novo { display:grid; grid-template-columns:1.4fr 1fr 1fr auto; gap:10px; align-items:end; padding:14px; margin-bottom:14px; border:1px solid rgba(232,163,61,.35); border-radius:10px; }
+.novo label, .escolha { display:grid; gap:6px; font-size:12px; color:var(--muted); min-width:0; }
+#laztro-app input, #laztro-app select { width:100%; min-width:0; padding:9px; border-radius:8px; border:1px solid var(--line); background:#111; color:#fff; font:400 16px Inter,sans-serif; color-scheme:dark; }
+.dica, .vazio { color:#777; font-size:12px; margin-top:14px; }
+.estoque { display:grid; gap:18px; }
+.estoque div { display:grid; grid-template-columns:1fr auto; gap:8px; font-size:14px; }
+.estoque i { grid-column:1/-1; height:8px; border-radius:9px; background:#171717; overflow:hidden; }
+.estoque u { display:block; height:100%; background:var(--laztro); }
+.escolha { max-width:340px; margin-bottom:22px; }
+.passos { list-style:none; display:grid; }
+.passos li { position:relative; display:grid; gap:3px; padding:0 0 22px 30px; }
+.passos li::before { content:""; position:absolute; left:0; top:4px; width:13px; height:13px; background:var(--laztro); }
+.passos li:not(:last-child)::after { content:""; position:absolute; left:6px; top:21px; bottom:4px; width:1px; background:rgba(232,163,61,.35); }
+.passos b { font-weight:500; font-size:14px; }
+.passos span { font-size:13px; color:var(--muted); }
+
+@media (max-width:860px) {
+  .hero .nav { flex-wrap:wrap; row-gap:8px; }
+  .hero .nav .links { display:flex; order:3; width:100%; justify-content:center; gap:10px; }
+  .hero .nav .links a { padding:8px 14px; border:1px solid var(--line); border-radius:9px; font-size:13px; color:var(--text); }
+  .sobre { grid-template-columns:1fr; min-height:0; }
+  #fluid { min-height:0; height:280px; }
+  #laztro-app { grid-template-columns:1fr; }
+  #laztro-app aside { flex-direction:row; overflow-x:auto; border-right:0; border-bottom:1px solid var(--line); padding:8px; }
+  #laztro-app .marca { display:none; }
+  #laztro-app aside button { white-space:nowrap; padding:9px 10px; font-size:13px; }
+  #laztro-app aside button.on { box-shadow:inset 0 -2px var(--laztro); }
+  #laztro-app main { padding:16px 12px; }
+  .kpis { gap:6px; } .kpis div { padding:10px 8px; } .kpis small { font-size:10px; } .kpis strong { font-size:22px; }
+  .linha { grid-template-columns:44px 1fr auto; } .linha .tag { grid-column:2/-1; justify-self:start; }
+  .novo { grid-template-columns:1fr; }
+}
+@media (prefers-reduced-motion:reduce) { dialog.janela[open] { animation:none; } }

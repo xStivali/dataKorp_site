@@ -1,0 +1,13 @@
+# pesquisa de mercado e estratégia: privado
+data/
+
+# fonte dos componentes de terceiros (Originkit): licença de redistribuição não confirmada
+landing page/js/src/
+
+# segredos e arquivos locais
+.env
+.env.*
+.DS_Store
+.claude/
+.originkit/
+node_modules/

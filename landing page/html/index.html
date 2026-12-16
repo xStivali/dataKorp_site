@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DataKorp. Softwares, dados e automação</title>
+  <meta name="description" content="A DataKorp desenvolve softwares, dashboards e integrações de dados. Conheça o Laztro, sistema para a agroindústria artesanal.">
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@1&family=Inter:wght@400;500&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/index.css">
+  <link rel="stylesheet" href="../css/janelas.css">
+</head>
+<body>
+  <section class="hero">
+    <header class="nav reveal">
+      <img class="logo" src="../assets/datakorp-logo-branco.png" alt="DataKorp.">
+      <nav class="links"><a href="#servicos" data-modal="modal-sobre" aria-haspopup="dialog">O que fazemos</a><a href="#laztro" data-modal="modal-laztro" aria-haspopup="dialog">Laztro</a></nav>
+      <a class="btn primary" href="https://wa.me/5519998604640?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20DataKorp%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20trabalho%20de%20voc%C3%AAs." target="_blank" rel="noopener">Fale com a gente</a>
+    </header>
+    <div class="intro">
+      <div class="orbit reveal" style="--d:80ms"><i></i>Software, dados e automação</div>
+      <h1 class="reveal" style="--d:160ms">Seu negócio merece mais que uma <span class="serif">planilha.</span></h1>
+      <div class="buttons reveal" style="--d:320ms">
+        <a class="btn primary" href="#laztro">Conhecer o Laztro</a>
+        <a class="btn ghost" href="https://wa.me/5519998604640?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20DataKorp%20e%20tenho%20um%20projeto%20em%20mente.%20Podemos%20conversar%3F" target="_blank" rel="noopener">Falar sobre um projeto</a>
+      </div>
+    </div>
+    <div id="tornado" aria-hidden="true"></div>
+    <div class="ticker" id="servicos">
+      <div class="track"><span>Software sob medida</span><span>SaaS para nichos</span><span>Dashboards</span><span>ETLs</span><span>Integração de dados</span><span>Automação de processos</span><span>Software sob medida</span><span>SaaS para nichos</span><span>Dashboards</span><span>ETLs</span><span>Integração de dados</span><span>Automação de processos</span><span>Software sob medida</span><span>SaaS para nichos</span><span>Dashboards</span><span>ETLs</span><span>Integração de dados</span><span>Automação de processos</span><span>Software sob medida</span><span>SaaS para nichos</span><span>Dashboards</span><span>ETLs</span><span>Integração de dados</span><span>Automação de processos</span></div>
+    </div>
+  </section>
+
+  <section class="laztro" id="laztro">
+    <div class="copy">
+      <div class="badge"><i></i>Nosso primeiro software. Em desenvolvimento</div>
+      <h2>Laztro. Sua produção com prova. <span>Lote por lote.</span></h2>
+      <p class="sub">O sistema para quem faz queijo, mel e embutidos de forma artesanal, e precisa saber o que produziu, o que tem em estoque e para quem vendeu.</p>
+      <ul class="features">
+        <li>Produção e estoque controlados por lote</li>
+        <li>Rastreabilidade da matéria-prima até a venda</li>
+        <li>Aviso de produto perto de vencer</li>
+        <li>Registros organizados para a inspeção</li>
+      </ul>
+      <div class="buttons"><a class="btn primary" href="#contato">Teste grátis por 7 dias</a></div>
+    </div>
+    <div class="stage">
+      <div class="device">
+        <div class="screen">
+          <div class="layer" id="text-layer"></div>
+          <div class="layer" id="ambient-layer" data-off></div>
+        </div>
+      </div>
+      <div class="modes" role="group" aria-label="Demonstração">
+        <button class="mode" type="button" data-text="LAZTRO"><i></i>Laztro</button>
+        <button class="mode" type="button" data-text="LOTE 042 OK"><i></i>Lotes</button>
+        <button class="mode" type="button" data-text="VENCE EM 7 DIAS"><i></i>Validade</button>
+        <button class="mode" type="button" data-text=""><i></i>Dashboard</button>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contato">DataKorp. Softwares, dados e automação.</footer>
+  <dialog class="janela" id="modal-sobre" aria-labelledby="t-sobre">
+    <button class="fechar" type="button" data-fechar aria-label="Fechar">×</button>
+    <div class="sobre">
+      <div id="fluid" aria-hidden="true"></div>
+      <div class="texto">
+        <h2 id="t-sobre">O que fazemos.</h2>
+        <p>A DataKorp desenvolve sistemas, dashboards e integrações de dados para empresas que querem parar de apagar incêndio e começar a enxergar a própria operação.</p>
+        <ul>
+          <li>Software sob medida</li>
+          <li>SaaS para nichos</li>
+          <li>Dashboards</li>
+          <li>ETLs e integração de dados</li>
+          <li>Automação de processos</li>
+        </ul>
+        <a class="btn primary" href="https://wa.me/5519998604640?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20DataKorp%20e%20tenho%20um%20projeto%20em%20mente.%20Podemos%20conversar%3F" target="_blank" rel="noopener">Falar sobre um projeto</a>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="janela" id="modal-laztro" aria-labelledby="t-laztro">
+    <button class="fechar" type="button" data-fechar aria-label="Fechar">×</button>
+    <div class="previa">
+      <header>
+        <h2 id="t-laztro">Conheça o Laztro por dentro.</h2>
+        <p>Pode clicar em tudo. Prévia do sistema em desenvolvimento, com dados de exemplo.</p>
+      </header>
+      <div id="laztro-app"></div>
+    </div>
+  </dialog>
+
+  <script src="../js/hero-18.js"></script>
+  <script src="../js/laztro-preview.js"></script>
+  <script src="../js/janelas.js"></script>
+</body>
+</html>
