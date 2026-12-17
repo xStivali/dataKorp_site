@@ -11,3 +11,6 @@ landing page/js/src/
 .claude/
 .originkit/
 node_modules/
+
+# produto Laztro: vai para um repositório privado próprio
+laztro/
